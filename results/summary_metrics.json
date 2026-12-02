@@ -1,0 +1,173 @@
+{
+  "mission": {
+    "duration_s": 60.0,
+    "gps_loss_s": 10.0,
+    "gps_return_s": 55.0,
+    "gps_denied_s": 45.0,
+    "blackout_nominal_s": [
+      32.0,
+      33.5
+    ],
+    "mass_kg": 1.2,
+    "path_length_m": 111.11743046980182,
+    "n_obstacles": 33,
+    "n_landmarks": 122
+  },
+  "planner": {
+    "planned_min_clearance_m": 1.0998439799767155,
+    "inflation_radius_m": 1.35,
+    "v_max_mps": 2.856020432607631,
+    "a_max_mps2": 3.157976740121912,
+    "plan_time_s": 0.5373025420121849,
+    "n_waypoints": 27,
+    "replans_for_spline_overshoot": 1
+  },
+  "nominal": {
+    "rms_h_vi": 0.1103497098709239,
+    "rms_h_imu": 14.832967923011445,
+    "max_h_vi": 0.17518716776847132,
+    "max_h_imu": 35.879247170174715,
+    "err_vi_at_gps_return": 0.1750852896426006,
+    "err_imu_at_gps_return": 35.879247170174715,
+    "landing_err": 0.033951554113408756,
+    "landing_err_est": 0.010992643143820282,
+    "min_clearance": 1.1407136340406048,
+    "collision": false,
+    "passed": true,
+    "final_xy": [
+      46.0215751654169,
+      3.9737851136956652
+    ],
+    "wind_peak_mps": 5.0,
+    "drift_reduction_x": 134.41782439085316,
+    "ekf_rejects": 0,
+    "min_P_eig": 7.004123614674328e-09,
+    "max_P_asymmetry": 0.0,
+    "coverage_3sigma_xyz": [
+      0.962,
+      0.9837777777777778,
+      1.0
+    ],
+    "sigma_pos_pre_blackout_m": 0.07375494393738559,
+    "sigma_pos_end_blackout_m": 0.09147753083402606,
+    "sigma_pos_recovered_m": 0.07937956573265044,
+    "monitor_min_clearance_m": 1.0638671447098091,
+    "landmarks_per_frame_mean": 4.865
+  },
+  "nominal_no_gps_return": {
+    "rms_h_vi": 0.1103497098709239,
+    "rms_h_imu": 14.832967923011445,
+    "max_h_vi": 0.17518716776847132,
+    "max_h_imu": 35.879247170174715,
+    "err_vi_at_gps_return": 0.1750852896426006,
+    "err_imu_at_gps_return": 35.879247170174715,
+    "landing_err": 0.1327559239013996,
+    "landing_err_est": 0.12353986431899752,
+    "min_clearance": 1.1407136340406048,
+    "collision": false,
+    "passed": true,
+    "final_xy": [
+      45.88464399031547,
+      3.9342951572517197
+    ]
+  },
+  "monte_carlo": {
+    "n_runs": 100,
+    "rms_h_vi_mean": 0.1772640049734392,
+    "rms_h_vi_median": 0.16201453670568838,
+    "rms_h_vi_p95": 0.29811273556381584,
+    "rms_h_vi_max": 0.3668857893659554,
+    "rms_h_imu_mean": 15.586141022286501,
+    "rms_h_imu_median": 13.915244215992562,
+    "rms_h_imu_p95": 31.019962586449445,
+    "drift_reduction_x_median": 81.33376637229085,
+    "drift_reduction_x_min": 11.418014328376808,
+    "err_at_gps_return_vi_mean": 0.12074446836741445,
+    "err_at_gps_return_imu_mean": 37.230965903367895,
+    "landing_cep50_m": 0.06683364727486754,
+    "landing_cep95_m": 0.15124266139120707,
+    "landing_max_m": 0.20918719518168002,
+    "min_clearance_min_m": 0.9184010730184908,
+    "min_clearance_mean_m": 1.1027762197802538,
+    "collisions": 0,
+    "pass_rate_pct": 100.0,
+    "requirement_landing_m": 1.5,
+    "n_nominal_light": 50,
+    "n_degraded_light": 50,
+    "landing_cep95_nominal_light_m": 0.1314426652593693,
+    "landing_cep95_degraded_light_m": 0.1592452182695662,
+    "rms_h_vi_mean_nominal_light": 0.17682524819367765,
+    "rms_h_vi_mean_degraded_light": 0.17770276175320074,
+    "degraded_light_threshold": 1.75,
+    "sweep": {
+      "wind_mps": [
+        2.0,
+        7.0
+      ],
+      "light_factor": [
+        1.0,
+        2.5
+      ],
+      "blackout_start_s": [
+        15.0,
+        50.0
+      ],
+      "blackout_dur_s": 1.5,
+      "imu_turnon_bias_scale": [
+        0.5,
+        1.5
+      ]
+    }
+  },
+  "timing": {
+    "imu_prop": {
+      "mean_ms": 0.0436747004763068,
+      "p99_ms": 0.04850002005696297,
+      "max_ms": 0.12720900122076273,
+      "budget_ms": 5.0,
+      "margin_x": 103.09274087160236,
+      "n": 12000
+    },
+    "control": {
+      "mean_ms": 0.05675343932428708,
+      "p99_ms": 0.06333296303637326,
+      "max_ms": 0.2491659251973033,
+      "budget_ms": 5.0,
+      "margin_x": 78.94783001275987,
+      "n": 12000
+    },
+    "flow_range": {
+      "mean_ms": 0.06401421011491229,
+      "p99_ms": 0.0719169620424509,
+      "max_ms": 0.5391249433159828,
+      "budget_ms": 33.333333333333336,
+      "margin_x": 463.4975169509725,
+      "n": 1801
+    },
+    "landmark": {
+      "mean_ms": 0.3141804332456862,
+      "p99_ms": 0.34972835332155217,
+      "max_ms": 0.44487498234957457,
+      "budget_ms": 100.0,
+      "margin_x": 285.93621034796854,
+      "n": 600
+    },
+    "planner": {
+      "mean_ms": 0.1632655638968572,
+      "p99_ms": 0.18054941087029874,
+      "max_ms": 0.19079202320426702,
+      "budget_ms": 100.0,
+      "margin_x": 553.8650030369637,
+      "n": 600
+    },
+    "fast_loop_total": {
+      "mean_ms": 0.10042813980059388,
+      "p99_ms": 0.10916695464402437,
+      "max_ms": 0.28399901930242777,
+      "budget_ms": 5.0,
+      "margin_x": 45.801405895256345,
+      "n": 12000
+    }
+  },
+  "wallclock_s": 46.22383999824524
+}
